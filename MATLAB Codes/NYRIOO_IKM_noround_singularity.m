@@ -10,11 +10,7 @@ syms  DH1 th1 th2 th3 th4 th5 th6 l1 l2 l3 l4 l5 l6 l7  wx wy wz
 
  l7=0;
  l8=0;
-%  l7=0;
-%  l8=0;
- % for the example in lec 4 L7=50; 
- % for the example in the practical session that you have a photo of L7=0;
- 
+
 %  ex=61.17;
 %  ey=-67.296;
 %  ez=626.99;

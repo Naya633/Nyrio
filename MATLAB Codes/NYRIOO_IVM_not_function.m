@@ -83,46 +83,6 @@ J=simplify(J);
  J_inv_k=subs(J_inv,[th1,th2,th3,th4,th5,th6],[th1_k,th2_k,th3_k,th4_k,th5_k,th6_k]);
  W=round(J_inv_k*W_k,5)
  
-%  det_J=simplify(det(J));
-%  eq=[det_J==0];
-%  s=solve(eq,[th1,th2,th3,th4,th5,th6])
-%  s.th1
-%  s.th2
-%  s.th3
-%  s.th4
-%  s.th5
-%  s.th6
- 
-%  l2*s5*((l3^2*cos(th2 + 2*th3))/2 - (l4^2*cos(th2 + 2*th3))/2 - (c2*l3^2)/2 - (c2*l4^2)/2 - (l2*l3*cos(th2 - th3))/2 + (l2*l4*sin(th2 - th3))/2 + l3*l4*sin(th2 + 2*th3) + (c23*l2*l3)/2 + (l2*l4*s23)/2)
- 
-% subs(det_J,{sin(th1),sin(th2),sin(th3),sin(th4),sin(th5),sin(th6),cos(th1),cos(th2),cos(th3),cos(th4),cos(th5),cos(th6),sin(th2+th3),cos(th2+th3)},{'s1','s2','s3','s4','s5','s6', 'c1','c2','c3','c4','c5','c6','s23','c23'})
- 
- 
-
- 
- 
- 
- 
- 
-%  for i=1:3
-%     A(:,i)=[ cross(Z(:,i),(O(:,4)-O(:,i))) ];
-%     B(:,i)=[0;0;0];
-%     C(:,i)=Z(:,i);
-%     D(:,i)=Z(:,i+4);
-%  end
-% J_w=[A B; C D];
-% 
-% J_w_k=subs(J_w,[th1,th2,th3,th4,th5,th6],[th1_k,th2_k,th3_k,th4_k,th5_k,th6_k]);
-% W123_k=[w1;w2;w3];
-% W456_k=[w4;w5;w6];
-% Vw=subs(A,[th1,th2,th3],[th1_k,th2_k,th3_k])*W123_k
-% Ww=subs(C,[th1,th2,th3],[th1_k,th2_k,th3_k])*W123_k+subs(D,[th4,th5,th6],[th4_k,th5_k,th6_k])*W456_k
-% O_k=subs(O,[th1,th2,th3,th4,th5,th6],[th1_k,th2_k,th3_k,th4_k,th5_k,th6_k])
-% V2(1:3,1)=[Vw+cross(Ww,(O_k(:,end)-O_k(:,4)))];
-% V2(4:6,1)=Ww;
-% V
-% V2
-% % J_w_k-J_k
 
 
  
